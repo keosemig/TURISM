@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- Header Navigation --- */
+        header {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover, nav ul li a.active {
+            color: #1abc9c;
+        }
+
+        /* --- Layout Container --- */
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2.5rem;
+            color: #2c3e50;
+        }
+
+        .contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-info, .contact-form-container {
+            flex: 1;
+            min-width: 300px;
+            background: #fff;
+            padding: 2.5rem;
+            border: 1px solid #e1e8ed;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- Section Titles --- */
+        .contact-info h2, .contact-form-container h2 {
+            margin-bottom: 1.5rem;
+            color: #2c3e50;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .contact-info h2::after, .contact-form-container h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: #1abc9c; /* Added color so the line appears */
+        }
+
+        /* --- Info Items --- */
+        .info-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .info-item h3 {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            margin-bottom: 0.2rem;
+        }
+
+        .info-item p {
+            font-size: 1rem;
+            color: #34495e;
+        }
+
+        /* --- Form Elements --- */
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #4a5568;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+            outline: none;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: #1abc9c;
+        }
+
+        /* --- Submit Button styling fixed --- */
+        .submit-btn {
+            background-color: #1abc9c;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+            width: 100%;
+        }
+        
+        .submit-btn:hover {
+            background-color: #16a085;
+        }
+
+        .submit-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* --- Optional Map Placeholder --- */
+       .map-container {
+            background: #e2e8f0;
+            border: 1px solid #cbd5e0; /* Changed from dashed to solid */
+            border-radius: 8px;
+            height: 400px; /* Gives the map a nice, tall desktop height */
+            margin-top: 3rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            overflow: hidden; /* This keeps the map corners rounded inside the container */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><h1>Mywebsite</h1></div>
+        <nav>
+            <ul>
+                <li><a href="index(home).html"><b>Home</b></a></li>
+                <li><a href="#"><b>Course</b></a></li>
+                <li><a href="#"><b>Gallery</b></a></li>
+                <li><a href="#"><b>Register</b></a></li>
+                <li><a href="#" class="active"><b>Contact</b></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 class="page-title">​ទំនាក់ទំនង</h2>
+
+        <div class="contact-wrapper">
+            
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                
+                <div class="info-item">
+                    <h3>Address</h3>
+                    <p>Boeung Kak<br>Phnom Penh</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Phone</h3>
+                    <p>099 888 777</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Email</h3>
+                    <p>info@mywebsite.com</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Working Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 5:00 PM<br>Saturday - Sunday: Closed</p>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <h2>Send a Message</h2>
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Message sent! (Demo)');">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+
+      <div class="map-container">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.570776735165!2d104.9123019!3d11.5825643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31095143b185f187%3A0x9d4e5f4cfc4be907!2sBoeung%20Kak!5e0!3m2!1sen!2skh!4v1710000000000!5m2!1sen!2skh" 
+        width="100%" 
+        height="100%" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <style>
+    * {
+       box-sizing: border-box;
+       margin: 0;
+       padding: 0;
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+        background-color: #2c3e50;
+        color: #ffffff;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+     nav ul {
+        display: flex;
+        list-style: none;
+    }
+
+    nav ul li {
+        margin-left: 20px;
+    }
+
+    nav ul li a {
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover, nav ul li a.active {
+        color: #1abc9c;
+    }
+    .logo h1 {
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+    }
+    body {
+        background-color: #f4f7f6;
+        color: #333;
+        line-height: 1.6;
+    }
+     
+
+    .main_card {
+        width: 100%;
+        max-width: 1200px;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        padding: 1.5rem;
+    }
+
+       
+    .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 340px;  
+            border: 1px solid #e2e8f0;  
+            border-radius: 12px;  
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);  
+            display: flex;
+            flex-direction: column;
+            padding: 1.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;  
+    }
+
+    </style>
+</head>
+<body>
+    <header>
+         <div class="logo"><h1>Fruit Juices</h1></div>
+           <nav>
+                <ul>
+                    <li><a href="#"><b>Home</b></a></li>
+                    <li><a href="#"><b>Gallery</b></a></li>
+                    <li><a href="#"><b>Contact</b></a></li>
+                </ul>
+           </nav>
+    </header>
+       <section>
+            <div class="main_card">
+                <div class="card" >
+                    <h2 align="center">Mango juice</h2>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRIEvCQBWtr--ZOWo5Zy3J_1prayu4_Vdbd0TtSnQUBw&s=10" alt="">
+                    <p>A refreshing drink that provides a natural burst of flavor.</p>
+                    <p>Price: $2</p>
+                    <button type="buy">Buy Now</button>
+        </section>
+        <section>    
+               <div class="main_card">
+                <div class="card" >
+                    <h2 align="center">Apple juice</h2>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYJhKQSULxzeX2ozvWlPyjpoeOUbwkCx77XjiNar6vMw&s=10" alt="">
+                    <p>A refreshing drink that provides a natural burst of flavor.</p>
+                    <p>Price: $2</p>
+                    <button type="buy">Buy Now</button>
+    
+       </section>
+</body>
+</html>

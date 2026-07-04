@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website title</title>
+    <style>
+     
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        
+        header {
+            background-color: #ece4ea; 
+            color: #121212;
+            padding: 15px 30px;
+            border-bottom: 4px ;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .branding {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ebf0f4;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .site-title {
+            font-size: 14px;
+            color: #bdc3c7;
+        }
+ 
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #1a1919;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 8px 12px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #379bd5;
+        }
+
+        
+       .hero {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdjD50DlbCSnoZ4kmclG0DdVc3V1mW1NbmDC2ie8Mh42Re8TZnn0USEWU&s=10'); 
+    background-repeat: no-repeat;
+    
+    /* 1. Keeps the image centered even when zooming/scaling */
+    background-position: center; 
+    
+    /* 2. Stretches the image to fully cover the whole background area */
+    background-size: cover; 
+
+    color: #fafafb;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+    text-align: center;  
+    min-height: 450px;
+    box-sizing: border-box;
+}
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            color: #f5f0f0;
+            text-align: center;
+        }
+
+       
+        .btn-start {
+            background-color: #3498db;
+            color: #ffffff;
+            padding: 12px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border: 2px solid transparent;
+            border-radius: 5px;  
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+
+        .about-section {
+            max-width: 800px;
+            margin: 60px auto; 
+            padding: 40px 20px;
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;  
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .about-section h2 {
+            font-size: 32px;
+            color: #1a252f;
+            margin-bottom: 10px;
+            text-align: center;
+            position: relative;
+        }
+
+        .about-section h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            margin: 5px auto 0 auto;
+        }
+
+        .about-section p {
+            font-size: 16px;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .about-section p:last-child {
+            margin-bottom: 0;
+        }
+
+     
+        footer {
+            background-color: #1a252f;
+            color: #bdc3c7;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="branding">
+            <div class="logo"> <img src="plam.png" width="60px" height="60px"alt=""></div>
+            <h3>ទេសចរខេត្ដកំពង់ធំ</h3>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#"><b>ទំព៏រដើម</b></a></li>
+                <li><a href="#"><b>អំពី</b></a></li>
+                <li><a href=" file:///C:/Users/MSI/Documents/PUC.@HTML2026/chapter%205.2%20flexbox%20feaures.pptx/StudentID%20Name%20Midterm/gallery.html"><b>រូបភាព</b></a></li>
+                <li><a href="file:///C:/Users/MSI/Documents/PUC.@HTML2026/Project@ALL%20DAYS/Register.html"><b>ចុះឈ្មោះ</b></a></li>
+                <li><a href="file:///C:/Users/MSI/Documents/PUC.@HTML2026/Project@ALL%20DAYS/Contact.html"><b>ទំនាក់ទំនង</b></a></li>
+            </ul>
+        </nav>
+    </header>
+      <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>សូមស្វារគមន៍មកកាន់ខេត្ដកំពង់ធំ</h1>
+        <p >ទេសភាព​​ស្រស់​ស្រាយ​ សេវាកម្ម​ ​ល្អ​ ផ្ដល់​​នូវ​ផាសុភាព</p>
+        <a href="#courses" class="btn-start">តោះដើរលេង</a>
+    </section>
+    <!-- About Section -->
+    <section class="about-section">
+        <h2>​ Tourism in Kompong Thom </h2>
+        <p>Kampong Thom offers a peaceful, off-the-beaten-track alternative to Cambodia's bustling tourist hubs, serving as a captivating blend of ancient history and rustic countryside charm. The province's crowning jewel is Sambor Prei Kuk, a UNESCO World Heritage site featuring 7th-century pre-Angkorian brick temples blanketed by quiet forest and winding tree roots. Beyond these ruins, travelers can climb the 809 steps of Phnom Santuk, a sacred mountain offering panoramic views of local rice fields and elaborate Buddha shrines, or unwind by the tranquil waters of Prey Pros Lake. With its scenic location along the Stung Sen River and rich community-based homestays, Kampong Thom gives visitors an authentic look into rural Khmer life, local artisan workshops, and vibrant traditional markets.</p>
+        <p>ទេសចរណ៍នៅក្នុង ខេត្តកំពង់ធំ ផ្តល់នូវបទពិសោធន៍ដ៏ស្ងប់ស្ងាត់មួយខុសប្លែកពីតំបន់ទេសចរណ៍ដ៏មមាញឹកដទៃទៀតនៅក្នុងប្រទេសកម្ពុជា តាមរយៈការរួមបញ្ចូលគ្នាយ៉ាងទាក់ទាញរវាងប្រវត្តិសាស្ត្រដ៏យូរលង់ និងសម្រស់ធម្មជាតិដ៏ស្រស់បំព្រងនៃជនបទ។ ត្បូងពេជ្រដ៏មានតម្លៃបំផុតរបស់ខេត្តនេះ គឺ ប្រាសាទសំបូរព្រៃគុក  ដែលជាតំបន់បេតិកភណ្ឌពិភពលោករបស់អង្គការ UNESCO ដោយមានបង្កប់នូវប្រាសាទឥដ្ឋបុរាណតាំងពីសតវត្សរ៍ទី៧ ក្នុងសម័យមុនអង្គរ ហ៊ុំព័ទ្ធទៅដោយព្រៃព្រឹក្សាដ៏ត្រជាក់ស្រទន់ និងឫសឈើដុះព័ទ្ធជុំវិញយ៉ាងអស្ចារ្យ។ ក្រៅពីតំបន់ប្រវត្តិសាស្ត្រនេះ ភ្ញៀវទេសចរក៏អាចឡើងជណ្តើរចំនួន ៨០៩ កាំ ទៅកាន់កំពូលភ្នំ ភ្នំសន្ទុក  ដែលជាទីសក្ការបូជាដ៏ស័ក្តិសិទ្ធិ អាចទស្សនាទិដ្ឋភាពវាលស្រែខៀវស្រងាត់ដាច់កន្ទុយភ្នែក និងរូបបដិមាព្រះពុទ្ធយ៉ាងផ្ចិតផ្ចង់ ឬក៏អាចទៅសម្រាកលំហែកាយនៅមាត់បឹងប្រទាល ព្រៃប្រាស់ ផងដែរ។ ជាមួយនឹងទីតាំងដ៏មានសក្តានុពលតាមបណ្តោយស្ទឹងសែន រួមទាំងសហគមន៍ស្នាក់នៅ (Homestays) ខេត្តកំពង់ធំបានបង្ហាញឱ្យភ្ញៀវទេសចរឃើញពីជីវភាពរស់នៅពិតៗរបស់ប្រជាជនខ្មែរនៅតាមជនបទ សិប្បកម្មក្នុងស្រុក និងផ្សារប្រពៃណីដ៏រស់រវើក។</p>
+    </section>
+
+    <footer>
+        <p>&copy;www.tourisminkompongthom. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

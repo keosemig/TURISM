@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful CSS Grid Image Gallery</title>
+    <style>
+         
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+         
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;  
+            gap:20px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);  
+        }
+
+         
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;  
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            
+            
+            aspect-ratio: 4 / 3; 
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1); 
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>ទេភាពតំបន់ទេចរនៅ​ខេត្ដ​កំពង់ធំ</h1>
+
+    <div class="gallery-container">
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=1" alt="Gallery Image 1"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=2" alt="Gallery Image 2"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=3" alt="Gallery Image 3"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=4" alt="Gallery Image 4"></div>
+        
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=1" alt="Gallery Image 1"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=2" alt="Gallery Image 2"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=3" alt="Gallery Image 3"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=4" alt="Gallery Image 4"></div>
+        
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=1" alt="Gallery Image 1"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=2" alt="Gallery Image 2"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=3" alt="Gallery Image 3"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/450?random=4" alt="Gallery Image 4"></div>
+        <a href="file:///C:/Users/MSI/Documents/PUC.@HTML2026/chapter%205.2%20flexbox%20feaures.pptx/StudentID%20Name%20Midterm/index(home).html"><button type="home">Homepage</button></a></button>
+    </div>
+
+</body>
+</html>
